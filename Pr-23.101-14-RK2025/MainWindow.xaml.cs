@@ -4,7 +4,7 @@ using System.Windows;
 using System.Windows.Controls;
 using Pr_23._101_14_RK2025.Entity;
 
-namespace Pr_23._101_filippov_3
+namespace Pr_23._101_filippov_2
 {
     public partial class MainWindow : Window
     {
